@@ -1,0 +1,14 @@
+# Laravel / Symfony
+vendor/
+node_modules/
+.env
+var/
+storage/logs/
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+/.vscode
+
